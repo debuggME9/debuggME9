@@ -1,5 +1,5 @@
 # 💫 About Me:
-Building a personal web portfolio and improving real-world full-stack web projects.<br><br>👯 I’m looking to collaborate on<br>Web development projects, portfolio websites, backend systems, and interesting full-stack ideas.<br><br>🤝 I’m looking for help with<br>Optimizing backend logic, improving project structure, and deploying full-stack applications.<br><br>🌱 I’m currently learning<br>Advanced full-stack development, backend optimization, and better database design.<br><br>💬 Ask me about<br>HTML, CSS, PHP, Python, Java, C, SQL, MongoDB, and full-stack web development basics.<br><br>⚡ Fun fact<br>I enjoy learning by building projects and upgrading them step by step 🚀<br>
+Building a personal web portfolio <br><<br>⚡ Fun fact<br>I enjoy learning by building projects and upgrading them step by step 🚀<br>
 
 
 ## 🌐 Socials:
